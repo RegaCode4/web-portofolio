@@ -49,6 +49,45 @@ export const portfolioData = {
       imageCount: 5,
       tags: ["Flutter", "SQLite", "Android", "FigCraft", "UI/UX"],
       link: "https://routina.web.id/id/"
+    },
+    {
+      id: "tagihin-landing-page",
+      title: "TagihIn Landing Page",
+      category: "Web",
+      season: "Nov 2026",
+      role: "Role — Web Design & Frontend",
+      description:
+        "Product landing page for TagihIn, a shared bill and boarding-house dues manager. Built with Astro, GSAP, and Lenis smooth scroll featuring interactive app previews, workflow steps, and FAQ.",
+      image: "/images/projects/tagihin-web/slide-3.png",
+      images: [
+        "/images/projects/tagihin-web/slide-3.png",
+        "/images/projects/tagihin-web/slide-1.png",
+        "/images/projects/tagihin-web/slide-4.png",
+        "/images/projects/tagihin-web/slide-2.png"
+      ],
+      imageCount: 4,
+      tags: ["Astro", "GSAP", "Lenis", "Figma", "FigCraft"],
+      link: "https://tagihin.my.id"
+    },
+    {
+      id: "tagihin-web-app",
+      title: "TagihIn — Shared Bill & Dues App",
+      category: "Web App",
+      season: "Nov 2026",
+      role: "Role — Full Stack & UI/UX",
+      description:
+        "Mobile-first web application for managing boarding-house bills and group dues built with Next.js and Supabase. Create billing rooms, auto-split amounts per period, track payment checklists & history, and trigger WhatsApp reminders via wa.me.",
+      image: "/images/projects/tagihin-app/01-app-angled-showcase.png",
+      images: [
+        "/images/projects/tagihin-app/01-app-angled-showcase.png",
+        "/images/projects/tagihin-app/02-app-three-screens.png",
+        "/images/projects/tagihin-app/03-app-room-checklist.png",
+        "/images/projects/tagihin-app/04-app-history-account.png",
+        "/images/projects/tagihin-app/05-app-design-system.png"
+      ],
+      imageCount: 5,
+      tags: ["Next.js", "Supabase", "TypeScript", "Tailwind CSS", "Figma"],
+      link: "https://tagihin.my.id"
     }
   ],
   blogs: []

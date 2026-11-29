@@ -56,7 +56,7 @@ export default function ProjectModal({ project, onClose }) {
           className="relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white border border-zinc-200 shadow-2xl"
         >
           {/* Header Image / Gallery */}
-          <div className="relative h-72 sm:h-[420px] w-full bg-[#ebe8df] overflow-hidden select-none">
+          <div className="relative h-72 sm:h-[420px] w-full bg-zinc-100 overflow-hidden select-none">
             <img 
               src={currentImage} 
               alt={`${project.title} — slide ${activeIndex + 1}`}
