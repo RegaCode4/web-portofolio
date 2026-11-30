@@ -88,6 +88,51 @@ export const portfolioData = {
       imageCount: 5,
       tags: ["Next.js", "Supabase", "TypeScript", "Tailwind CSS", "Figma"],
       link: "https://tagihin.my.id"
+    },
+    {
+      id: "apotek-digital-web",
+      title: "Apotek Digital — Pharmacy Storefront",
+      category: "Web",
+      season: "Nov 2026",
+      role: "Role — Web Design & Frontend",
+      description:
+        "Modern pharmacy storefront and real-time medicine stock checker built with React, Vite, Tailwind CSS, and GSAP. Features category browsing, prescription indicators, pharmacist WhatsApp consultation, and live inventory synchronization.",
+      image: "/images/projects/apotek-digital-web/slide-01.webp",
+      images: [
+        "/images/projects/apotek-digital-web/slide-01.webp",
+        "/images/projects/apotek-digital-web/slide-02.webp",
+        "/images/projects/apotek-digital-web/slide-03.webp",
+        "/images/projects/apotek-digital-web/slide-04.webp",
+        "/images/projects/apotek-digital-web/slide-05.webp",
+        "/images/projects/apotek-digital-web/slide-06.webp",
+        "/images/projects/apotek-digital-web/slide-07.webp"
+      ],
+      imageCount: 7,
+      tags: ["React", "Vite", "Tailwind CSS", "GSAP", "TypeScript"]
+    },
+    {
+      id: "apotek-digital-dashboard",
+      title: "Apotek Digital — POS & Management Dashboard",
+      category: "Web App",
+      season: "Nov 2026",
+      role: "Role — Full Stack & UI/UX",
+      description:
+        "End-to-end pharmacy operations dashboard built with Laravel, Livewire, and Tailwind CSS. Includes real-time sales analytics, POS cashier, medicine & category inventory, stock mutation & opname tracking, transaction history, reports, and role-based user management.",
+      image: "/images/projects/apotek-digital-dashboard/dashboard.webp",
+      images: [
+        "/images/projects/apotek-digital-dashboard/dashboard.webp",
+        "/images/projects/apotek-digital-dashboard/pos.webp",
+        "/images/projects/apotek-digital-dashboard/obat.webp",
+        "/images/projects/apotek-digital-dashboard/kategori.webp",
+        "/images/projects/apotek-digital-dashboard/mutasi.webp",
+        "/images/projects/apotek-digital-dashboard/stok-opname.webp",
+        "/images/projects/apotek-digital-dashboard/riwayat.webp",
+        "/images/projects/apotek-digital-dashboard/laporan.webp",
+        "/images/projects/apotek-digital-dashboard/users.webp",
+        "/images/projects/apotek-digital-dashboard/login.webp"
+      ],
+      imageCount: 10,
+      tags: ["Laravel", "Livewire", "Tailwind CSS", "Vite", "PHP"]
     }
   ],
   blogs: []
